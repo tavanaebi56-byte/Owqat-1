@@ -1,0 +1,3 @@
+if (window.owqatDesktop || /Electron/.test(navigator.userAgent)) document.documentElement.classList.add("is-desktop");
+/* امنیت: هر نام شهر/فایل که در HTML درج می‌شود باید escape شود (نام از فایل اکسل کاربر می‌آید). */
+window.escFa = function (v) { return String(v == null ? "" : v).replace(/[&<>"']/g, function (ch) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]; }); };

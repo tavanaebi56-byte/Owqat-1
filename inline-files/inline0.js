@@ -1,0 +1,1 @@
+if (window.owqatDesktop || /Electron/.test(navigator.userAgent)) document.documentElement.classList.add("is-desktop");

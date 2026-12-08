@@ -1,0 +1,1 @@
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("#slHelpLink");if(t){e.preventDefault();var h=document.getElementById("slHelpBox");if(h){h.hidden=!h.hidden;}}});
