@@ -1,0 +1,90 @@
+{
+  "name": "اوقات شرعی",
+  "short_name": "اوقات شرعی",
+  "description": "اوقات شرعی نمازهای پنجگانه با تقویم، اذان و تذکر بی‌صدا کردن گوشی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f5a3d",
+  "theme_color": "#0f5a3d",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "امروز",
+      "short_name": "امروز",
+      "url": "./index.html?sec=home",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "قبله‌نما",
+      "short_name": "قبله‌نما",
+      "url": "./index.html?sec=qibla",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "اوقات شهرها",
+      "short_name": "اوقات",
+      "url": "./index.html?sec=times",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "اذان و تذکر",
+      "short_name": "اذان و تذکر",
+      "url": "./index.html?sec=pray",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "قرآن و اذکار",
+      "short_name": "قرآن و اذکار",
+      "url": "./index.html?sec=quran",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
